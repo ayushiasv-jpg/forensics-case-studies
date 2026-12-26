@@ -22,5 +22,4 @@ after logging in, and escalate.
 A very small, made-up log. It does not prove an attack.
 
 ## Screenshots
-![Count by source IP](splunk-ip.png)
 ![Login results](splunk-logins.png)
